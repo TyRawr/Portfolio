@@ -1,6 +1,10 @@
 {
   "rewrites": [
     {
+      "source": "/huss-huss-huss",
+      "destination": "https://huss-huss-huss-beta.vercel.app/"
+    },
+    {
       "source": "/alien-extract",
       "destination": "https://alien-blacksite.vercel.app/"
     },
