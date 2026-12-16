@@ -5,6 +5,10 @@
       "destination": "https://huss-huss-huss-beta.vercel.app/"
     },
     {
+      "source": "/huss-huss-huss/:path*",
+      "destination": "https://huss-huss-huss-beta.vercel.app/:path*"
+    },
+    {
       "source": "/alien-extract",
       "destination": "https://alien-blacksite.vercel.app/"
     },
