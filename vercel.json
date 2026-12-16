@@ -1,0 +1,12 @@
+{
+  "rewrites": [
+    {
+      "source": "/alien-extract",
+      "destination": "https://alien-blacksite.vercel.app/"
+    },
+    {
+      "source": "/game/:path*",
+      "destination": "https://alien-blacksite.vercel.app/game/:path*"
+    }
+  ]
+}
