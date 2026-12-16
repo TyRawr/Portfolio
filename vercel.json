@@ -5,6 +5,10 @@
       "destination": "https://alien-blacksite.vercel.app/"
     },
     {
+      "source": "/assets/:path*",
+      "destination": "https://alien-blacksite.vercel.app/assets/:path*"
+    },
+    {
       "source": "/game/:path*",
       "destination": "https://alien-blacksite.vercel.app/game/:path*"
     }
